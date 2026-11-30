@@ -1,0 +1,421 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f5f9fc;
+}
+
+header {
+    background-color: white;
+    padding: 20px 7%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-bottom: 2px solid #e5e5e5;
+}
+
+.logo h1 {
+    color: #087f8c;
+}
+
+.logo p {
+    color: #666;
+    font-size: 14px;
+}
+
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #087f8c;
+}
+
+
+.hero {
+    min-height: 450px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 60px 7%;
+
+    background:
+        linear-gradient(
+            rgba(0, 100, 120, 0.75),
+            rgba(0, 100, 120, 0.75)
+        ),
+        url("hospital.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    color: white;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.button {
+    display: inline-block;
+
+    padding: 12px 25px;
+
+    background-color: white;
+    color: #087f8c;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    border-radius: 5px;
+}
+
+
+/* ================= COMMON SECTION ================= */
+
+.section {
+    padding: 70px 7%;
+}
+
+.section h2 {
+    text-align: center;
+    color: #087f8c;
+    margin-bottom: 10px;
+    font-size: 32px;
+}
+
+.section-intro {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #666;
+}
+
+
+/* ================= CARDS ================= */
+
+.card-container {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+.card {
+    background-color: white;
+
+    padding: 30px;
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 3px 10px rgba(0, 0, 0, 0.08);
+
+    border-top: 4px solid #087f8c;
+}
+
+.card h3 {
+    color: #087f8c;
+    margin-bottom: 10px;
+}
+
+
+/* ================= DOCTORS ================= */
+
+.doctors-section {
+    background-color: white;
+}
+
+.doctor-card {
+    text-align: center;
+
+    padding: 30px;
+
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.doctor-image {
+    width: 120px;
+    height: 120px;
+
+    margin: 0 auto 20px;
+
+    border-radius: 50%;
+
+    background-color: #e5f5f7;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.doctor-image span {
+    font-size: 55px;
+}
+
+.doctor-card h3 {
+    color: #087f8c;
+}
+
+
+/* ================= EMERGENCY ================= */
+
+.emergency {
+    padding: 60px 7%;
+
+    background-color: #c62828;
+
+    color: white;
+
+    text-align: center;
+}
+
+.emergency h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.emergency-number {
+    display: inline-block;
+
+    margin-top: 15px;
+
+    padding: 12px 30px;
+
+    background-color: white;
+
+    color: #c62828;
+
+    font-size: 24px;
+    font-weight: bold;
+
+    text-decoration: none;
+
+    border-radius: 5px;
+}
+
+
+/* ================= CONTACT ================= */
+
+.contact-container {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 50px;
+
+    max-width: 1000px;
+
+    margin: auto;
+}
+
+.contact-info {
+    background-color: white;
+
+    padding: 30px;
+
+    border-radius: 8px;
+}
+
+.contact-info h3 {
+    color: #087f8c;
+
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    margin-bottom: 15px;
+}
+
+
+/* ================= FORM ================= */
+
+.contact-form {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 5px;
+
+    font-family: inherit;
+}
+
+.contact-form button {
+    padding: 12px;
+
+    background-color: #087f8c;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 5px;
+
+    font-size: 16px;
+
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #065f69;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+    background-color: #073b4c;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 25px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+
+/* =================================================
+   RESPONSIVE DESIGN
+   ================================================= */
+
+
+/* ---------- TABLET ---------- */
+
+@media (max-width: 900px) {
+
+    header {
+        flex-direction: column;
+
+        gap: 15px;
+
+        text-align: center;
+    }
+
+    .card-container {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .hero h2 {
+        font-size: 40px;
+    }
+
+}
+
+
+/* ---------- MOBILE ---------- */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 20px;
+    }
+
+    nav {
+        flex-direction: column;
+
+        gap: 10px;
+
+        width: 100%;
+    }
+
+    nav a {
+        display: block;
+
+        padding: 8px;
+
+        border-bottom: 1px solid #eee;
+    }
+
+
+    .hero {
+        min-height: 400px;
+
+        padding: 40px 20px;
+
+        text-align: center;
+    }
+
+    .hero h2 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+
+    .section {
+        padding: 50px 20px;
+    }
+
+    .section h2 {
+        font-size: 28px;
+    }
+
+
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+
+
+    .contact-container {
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+    }
+
+
+    .emergency {
+        padding: 45px 20px;
+    }
+
+    .emergency h2 {
+        font-size: 28px;
+    }
+
+}
